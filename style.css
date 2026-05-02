@@ -25,11 +25,6 @@ body {
   align-items: center;
 }
 
-.logo {
-  color: white;
-  font-weight: bold;
-}
-
 .nav-links {
   display: flex;
   gap: 20px;
@@ -39,6 +34,11 @@ body {
 .nav-links a {
   color: white;
   text-decoration: none;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
 }
 
 /* HERO */
@@ -131,51 +131,189 @@ body {
   line-height: 1.8;
 }
 
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 80px;
-}
-
 main {
   max-width: 1144px;
   margin: auto;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
 /* KHUSUS UNTUK TAMPILAN DI HP*/
 @media (max-width: 768px) {
 
-  .hero {
-    flex-direction: column;
-    text-align: center;
-    padding: 40px 20px;
-  }
+.hero {
+  flex-direction: column;
+  text-align: center;
+  padding: 40px 20px;
+}
 
-  .foto-profil {
-    width: 140px;
-    height: 140px;
-  }
+.foto-profil {
+  width: 140px;
+  height: 140px;
+}
 
-  .nav {
-    flex-direction: column;
-    gap: 10px;
-  }
+.nav {
+  flex-direction: column;
+  gap: 10px;
+}
 
-  .nav-links {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-  }
+.nav-links {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
 
-  .section {
-    padding: 30px 20px;
-  }
+.section {
+  padding: 30px 20px;
+}
 
-  .section h2 {
-    font-size: 22px;
-    text-align: center;
-  }
+.section h2 {
+  font-size: 22px;
+  text-align: center;
+}
 
-  .kartu-hobi {
-    font-size: 14px;
-  }
+.kartu-hobi {
+  font-size: 14px;
+}
+}
+
+/* khusus untuk fitur bagian 1 dark/light mode */
+/* tombol toggle */
+.btn-toggle {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: white;
+  color: #c2185b;
+}
+
+/* dark mode */
+body.dark {
+  background: linear-gradient(135deg, #141422, #201a2b, #2a1a24);
+  color: #f0f0f0;
+}
+
+body.dark .header {
+  background: linear-gradient(90deg, #1a1a24, #241a2a);
+  border-bottom: 1px solid rgba(255, 92, 147, 0.15);
+}
+
+body.dark .kartu-hobi {
+  background: linear-gradient(145deg, #232336, #2f2330);
+  color: #fff;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+body.dark h1 {
+  color: #ffffff;
+}
+
+body.dark h2 {
+  color: #ff5c93;
+}
+
+body {
+  transition: 0.3s;
+}
+
+body.dark .btn {
+  background: linear-gradient(135deg, #ff4081, #e91e63);
+  color: white;
+}
+
+body.dark .kartu-hobi:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(233, 30, 99, 0.3);
+}
+
+body.dark .foto-profil {
+  box-shadow: 0 0 25px rgba(255, 92, 147, 0.25);
+}
+
+body.dark .section {
+  background-color: rgba(255, 255, 255, 0.015);
+}
+
+body.dark .logo {
+  color: #ff5c93;
+  text-shadow: 0 0 10px rgba(255, 92, 147, 0.2);
+}
+
+body.dark .hero {
+  background: radial-gradient(circle at top left, rgba(255, 92, 147, 0.08), transparent 40%);
+}
+
+/* untuk bagian fitur 2 */
+#hobiContent {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  transform: translateY(-10px);
+  margin-top: 10px;
+}
+
+#hobiContent.show {
+  max-height: 500px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#toggleHobi {
+  font-size: 16px;
+  padding: 12px 28px;
+  font-weight: 600;
+  display: inline-block;
+  margin: 20px auto;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+#toggleHobi:hover {
+  transform: scale(1.05);
+  transform: translateY(-2px);
+}
+
+/* untuk bagian fitur 3 */
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  background-color: #fff;
+  color: #333;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #e91e63;
+  box-shadow: 0 0 5px rgba(233, 30, 99, 0.3);
+}
+
+textarea.input {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+body.dark .input{
+  background: #1f1f2e;
+  color: #eee;
+  border: 1px solid #444;
+}
+
+.input::placeholder {
+  color: #999;
 }
