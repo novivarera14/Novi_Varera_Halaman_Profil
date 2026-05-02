@@ -19,6 +19,7 @@
         <li><a href="#hobi">Hobi</a></li>
         <li><a href="#kontak">Kontak</a></li>
       </ul>
+      <button id="toggleMode" class="btn-toggle">🌙 Dark Mode</button>
     </nav>
   </header>
 
@@ -29,7 +30,6 @@
       <div class="info">
         <h1>Novi Varera</h1>
         <p class="jurusan">Teknologi Informasi</p>
-
         <p class="deskripsi">
           Hai! perkenalkan, namaku Novi Varera. Aku mengambil jurusan Teknologi Informasi di Universitas Islam Negeri (UIN) Walisongo Semarang. 
           Saat ini aku semester 2 dan sedang mengikuti program pelatihan Sintech (Web Development). 
@@ -63,7 +63,7 @@
 
     <div class="kartu-hobi">
       <h3>Website Profil Pribadi</h3>
-      <p>Membuat website profil pribadi menggunakan HTML dan CSS 
+      <p>Membuat website profil pribadi menggunakan HTML, CSS, dan JavaScript
          yang menampilkan informasi diri seperti skill, project, hobi, dan kontak.</p>
     </div>
 
@@ -75,30 +75,37 @@
 
     <div class="kartu-hobi">
       <h3>Website Penjualan Produk MakeUp & Skincare</h3>
-      <p>Membuat website penjualan produk skincare menggunakan HTML, CSS, PHP, dan MySQL 
+      <p>Membuat website penjualan produk skincare menggunakan HTML, CSS, PHP, JavaScript, dan MySQL 
          yang menampilkan katalog produk, harga, serta informasi produk secara terstruktur.</p>
     </div>
     </div>
   </section>
-    <section id="hobi" class="section">
-      <h2>Hobi</h2>
-      <div class="grid-hobi">
-        <div class="kartu-hobi">Traveling</div>
-        <div class="kartu-hobi">Memasak</div>
-        <div class="kartu-hobi">Membaca</div>
-      </div>
-    </section>
+  
+  <section id="hobi" class="section">
+    <h2>Hobi</h2>
+    <button id="toggleHobi" class="btn">Lihat Hobi 👀</button>
+    <div id="hobiContent" class="grid-hobi hidden">
+    <div class="kartu-hobi">Traveling</div>
+    <div class="kartu-hobi">Memasak</div>
+    <div class="kartu-hobi">Membaca</div>
+  </div>
+</section>
 
-    <section id="kontak" class="section">
-      <h2>Kontak</h2>
-      <p>Email: kuliahnovi14@gmail.com</p>
-      <p>No Hp: +62 88983080184</p>
-      <p>Semarang, Jawa Tengah</p>
-    </section>
-  </main>
+  <section id="kontak" class="section">
+    <h2>Kontak</h2>
+    <form id="formKontak">
+    <input type="text" id="nama" placeholder="Nama" class="input" />
+    <input type="email" id="email" placeholder="Email" class="input" />
+    <textarea id="pesan" placeholder="Pesan" class="input"></textarea>
+    <button type="submit" class="btn">Kirim</button>
+  </form>
+  <p id="message"></p>
+</section>
+</main>
 
   <footer class="footer">
-    <p>Dibuat dengan HTML & CSS oleh Novi Varera. Thank You!</p>
+    <p>Dibuat dengan HTML, CSS, dan JavaScript oleh Novi Varera. Thank You!</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
